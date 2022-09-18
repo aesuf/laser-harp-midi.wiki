@@ -6,7 +6,7 @@
 
 * [Short KiCad tutorial](https://www.youtube.com/watch?v=l9b_6WLemmg)
 
-Altium - ECE department uses this, more resource intensive & requires access to UF server to use for free
+[Altium](https://www.altium.com/documentation/altium-designer) - ECE department uses this, more resource intensive & requires access to UF server to use for free
 
 * [Our resources](https://discord.com/channels/810927555959062631/810927556404576310/1000466503616974918) if you're in the discord server
 
