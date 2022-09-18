@@ -8,7 +8,7 @@ Altium - ECE department uses this, more resource intensive & requires access to 
 
 * [Dieter's Notes](https://discord.com/channels/810927555959062631/810927556404576310/1021137338836992000)
 
-* [Stapleton's Tutorials](https://www.youtube.com/channel/UCutfTyfmz-WB2hYA03RRN5A/featured)
+* [Stapleton's Tutorials](https://www.youtube.com/channel/UCutfTyfmz-WB2hYA03RRN5A/featured) - the GOAT
 
 ## Design Resources
 
