@@ -1,6 +1,10 @@
 ## PCB Design Software
 
-[Kicad](https://www.kicad.org/) - Free, open source, lighter but less powerful than Altium
+[KiCad](https://www.kicad.org/) - Free, open source, lighter but less powerful than Altium
+
+* [KiCad 6 tutorial](https://www.youtube.com/watch?v=5Be7XOMmPQE&t=2335s)
+
+* [Short KiCad tutorial](https://www.youtube.com/watch?v=l9b_6WLemmg)
 
 Altium - ECE department uses this, more resource intensive & requires access to UF server to use for free
 
@@ -15,3 +19,7 @@ Altium - ECE department uses this, more resource intensive & requires access to 
 [Trace Width Calculator](https://www.7pcb.com/trace-width-calculator)
 
 [Footprint Finder - SnapEDA](https://www.snapeda.com/)
+
+[Phil's Lab](https://www.youtube.com/c/PhilS94) - good design tutorials
+
+[Common PCB Design Mistakes](https://www.youtube.com/watch?v=D0X76Kbf8fQ)
